@@ -3,3 +3,6 @@ ctrl + x exit
 y yes save
 enter confirm
 
+adding new more line
+ls
+newer content 
